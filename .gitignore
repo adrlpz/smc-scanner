@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+scanner.log
+active_signals.json
+*.egg-info/
+dist/
+build/
